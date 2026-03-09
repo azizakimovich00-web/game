@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐾 Угадай цвет животного!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="stars"></div>
+
+  <!-- INTRO SCREEN -->
+  <div id="intro-screen" class="screen active">
+    <div class="intro-content">
+      <div class="game-logo">🐾</div>
+      <h1>Угадай цвет<br/>животного!</h1>
+      <p class="subtitle">Выбери животное и угадай его цвет!</p>
+      <div class="animal-preview-row">
+        <span>🦁</span><span>🐘</span><span>🐸</span><span>🦜</span><span>🐼</span>
+      </div>
+      <button id="start-btn" class="btn-main">▶ Начать игру!</button>
+    </div>
+  </div>
+
+  <!-- SELECT SCREEN -->
+  <div id="select-screen" class="screen">
+    <div class="progress-bar-wrap">
+      <div id="progress-bar" class="progress-bar"></div>
+    </div>
+    <h2 id="select-title">Выбери животное!</h2>
+    <div id="score-display" class="score-display">⭐ <span id="score">0</span></div>
+    <div id="animal-grid" class="animal-grid"></div>
+  </div>
+
+  <!-- QUESTION SCREEN -->
+  <div id="question-screen" class="screen">
+    <div class="progress-bar-wrap">
+      <div id="progress-bar2" class="progress-bar"></div>
+    </div>
+    <div id="score-display2" class="score-display">⭐ <span id="score2">0</span></div>
+
+    <div class="question-card">
+      <div id="animal-emoji-big" class="animal-emoji-big"></div>
+      <div id="animal-name-label" class="animal-name-label"></div>
+      <div class="speech-bubble">
+        <span id="question-text"></span>
+      </div>
+    </div>
+
+    <div id="color-options" class="color-options"></div>
+
+    <div id="feedback" class="feedback hidden"></div>
+  </div>
+
+  <!-- FINISH SCREEN -->
+  <div id="finish-screen" class="screen">
+    <div class="finish-content">
+      <div class="trophy">🏆</div>
+      <h2>Молодец!</h2>
+      <p>Ты знаешь цвета всех животных!</p>
+      <div class="final-score">
+        <span>⭐</span> <span id="final-score-val">0</span> очков
+      </div>
+      <div id="stars-earned" class="stars-earned"></div>
+      <button id="play-again-btn" class="btn-main">🔄 Играть снова!</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
